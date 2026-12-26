@@ -1,27 +1,13 @@
-## <img src="https://raw.githubusercontent.com/ythosa/ythosa/main/wave.gif" width="25"> Hi there! 
+## Hi, I’m Ruslan <img src="./wave.gif" width="25" alt="👋">
 
-My name is Ruslan and I'm a backend software engineer. I'm from Russia, living in ❄Saint Petersburg and currently studying at [Saint Petersburg State University](https://english.spbu.ru/about)
+I lead the backend team for **internal chat and video conferencing** at [Ozon Tech](https://github.com/ozontech). I write Go, tune PostgreSQL, and build AI tools for code reviews and releases.
 
-### 📫 How to reach me
+### A few pull requests I’m proud of
 
-All my contacts can be found [here](https://ythosa.github.io)
+- [Jitsi](https://github.com/jitsi/jicofo/pull/1365) — The server was online, but calls wouldn’t start. I traced the problem to a startup race and fixed it upstream.
+- [Excelize](https://github.com/qax-os/excelize/pull/2584) — Changing the title of a 100 MiB spreadsheet took **1.6 GiB** of RAM. My patch cut peak usage to **219 MiB** in a local benchmark.
+- [Go gRPC middleware](https://github.com/grpc-ecosystem/go-grpc-middleware/pull/828) — I fixed a data race in `Context()` during stream retries.
 
-### 🔧 Technologies & Tools
+For fun, I built [Pukiclang](https://github.com/ythosa/pukiclang), a tiny language with closures, a Go interpreter, and a cat that greets you in the REPL.
 
-![](https://img.shields.io/badge/Linux-informational?style=flat-square&logo=linux&logoColor=white&color=5194f0&bgcolor=110d17)
-![](https://img.shields.io/badge/Go-informational?style=flat-square&logo=Go&logoColor=white&color=5194f0&bgcolor=110d17)
-![](https://img.shields.io/badge/gRPC-Informational?style=flat-square&logo=SonarSource&logoColor=white&color=5194f0&bgcolor=110d17)
-![](https://img.shields.io/badge/PostgreSQL-informational?style=flat-square&logo=Postgresql&logoColor=white&color=5194f0&bgcolor=110d17)
-![](https://img.shields.io/badge/MongoDB-informational?style=flat-square&logo=mongodb&logoColor=white&color=5194f0&bgcolor=110d17)
-![](https://img.shields.io/badge/RabbitMQ-Informational?style=flat-square&logo=rabbitmq&logoColor=white&color=5194f0&bgcolor=110d17)
-![](https://img.shields.io/badge/Redis-Informational?style=flat-square&logo=redis&logoColor=white&color=5194f0&bgcolor=110d17)
-
-### 📈 GitHub Stats
-<p align="center">
-  <table>
-  <tr>
-      <td><img width="550px" align="left" src="https://github-readme-stats.vercel.app/api?username=ythosa&count_private=true&show_icons=true&theme=radical&include_all_commits=true&hide_border=true&hide_title=true" /></td>
-      <td><img width="550px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ythosa&layout=compact&langs_count=6&theme=radical&include_all_commits=true&count_private=true&show_icons=true&hide_border=true&hide_title=true" /></td>
-  </tr>   
-</table>
-</p>
+[Get in touch](https://ythosa.github.io/)
